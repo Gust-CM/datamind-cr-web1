@@ -1,0 +1,579 @@
+
+/* Proyecto Desarrollo Web I - DataMind */
+
+
+/* PALETA DE COLORES
+   Azul 1: #0D1523
+   Azul 2: #153744
+   Turquesa: #3DA5B7
+   Turquesa oscuro: #247B89
+   Gris claro: #C5D0D8
+   Fondo claro: #F4F7F8
+   Blanco: #FFFFFF
+   Texto: #334155
+   Bordes: #CBD5E1
+*/
+
+/* Fuente tipográfica */
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('fonts/Poppins-Regular.ttf');
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('fonts/Poppins-Bold.ttf');
+    font-weight: bold;
+}
+
+/* ---------- 1. ESTILOS GENERALES ---------- */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #F4F7F8;
+    color: #334155;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Títulos y subtítulos */
+
+h1 {
+    font-size: 42px;
+}
+
+h2 {
+    font-size: 28px;
+}
+
+h3 {
+    font-size: 21px;
+}
+
+h1, h2, h3 {
+    color: #0D1523;
+    line-height: 1.2;
+    margin-top: 0;
+}
+
+a {
+    color: #247B89;
+}
+
+
+/* ---------- 2. ENCABEZADO Y MENÚ ---------- */
+
+/* Distribución del encabezado, uso de Flexbox */
+
+.encabezado {
+    background-color: white;
+    padding: 16px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid #CBD5E1;
+}
+
+.logo img {
+    width: 220px;
+}
+
+/* Menú principal de navegacion */
+
+.menu-principal-lista {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-principal-enlace {
+    display: block;
+    text-decoration: none;
+    color: #0D1523;
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+.menu-principal-enlace:hover {
+    background-color: #E0F2F4;
+    color: #185663;
+}
+
+/* Identificador visual de la pag. actual */
+
+.menu-principal-enlace[aria-current="page"] {
+    background-color: #E0F2F4;
+    color: #185663;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+
+/* ---------- 3. SECCIONES Y PRESENTACIÓN ---------- */
+
+/* Clase reutilizada en las tres páginas */
+
+.seccion {
+    max-width: 1120px;
+    margin: auto;
+    padding: 48px 24px;
+}
+
+/* Presentación principal */
+
+.seccion-presentacion {
+    max-width: 100%;
+    background: linear-gradient(110deg, #0D1523, #205565);
+    color: #C5D0D8;
+    text-align: center;
+    padding: 64px 24px;
+}
+
+.seccion-presentacion h1 {
+    color: white;
+    max-width: 850px;
+    margin: 0 auto 20px;
+}
+
+.seccion-presentacion p {
+    max-width: 680px;
+    margin: 0 auto 24px;
+    font-size: 18px;
+}
+
+/* Imagen principal y descripción */
+
+.imagen-principal {
+    max-width: 850px;
+    margin: 28px auto;
+}
+
+.imagen-principal img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.imagen-principal figcaption {
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+/* Links navegación interna */
+
+.navegacion-interna ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+/* ---------- 4. BOTONES ---------- */
+
+/* Botones usan estilos compartidos */
+
+.boton,
+.navegacion-interna a {
+    display: inline-block;
+    background-color: #247B89;
+    color: white;
+    padding: 12px 20px;
+    border: 2px solid transparent;
+    border-radius: 7px;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background-color: #153744;
+    color: white;
+}
+
+/* Botones de navegación interna */
+
+.navegacion-interna a {
+    background-color: #3DA5B7;
+    color: #0D1523;
+}
+
+.navegacion-interna a:hover {
+    background-color: #75CED8;
+}
+
+
+/* ---------- 5. SERVICIOS ---------- */
+
+/* Distribución de servicios con Grid */
+
+.lista-servicios {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+    margin: 24px 0;
+}
+
+/* Estilos compartidos */
+
+.tarjeta-servicio,
+.galeria-figura,
+.formulario,
+.datos-contacto {
+    background-color: white;
+    border: 1px solid #CBD5E1;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px #00000010;
+}
+
+/* Tarjetas de servicios */
+
+.tarjeta-servicio {
+    padding: 28px;
+    border-top: 4px solid #3DA5B7;
+}
+
+/* Sección sobre nosotros */
+
+#nosotros {
+    border-top: 1px solid #CBD5E1;
+}
+
+
+/* ---------- 6. GALERÍA ---------- */
+
+/* Distribución de las imágenes con Grid */
+
+.galeria {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+    list-style: none;
+    padding: 0;
+    margin: 24px 0;
+}
+
+/* Tarjetas de la galería */
+
+.galeria-figura {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+}
+
+.galeria-figura img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background-color: #EAF1F3;
+}
+
+/* Títulos y descripciones de las imágenes */
+
+.galeria-figura figcaption {
+    padding: 20px;
+}
+
+.galeria-titulo {
+    display: block;
+    color: #0D1523;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.galeria-descripcion {
+    display: block;
+}
+
+/* Controles y filtros de la galería */
+
+.galeria-controles {
+    padding-bottom: 12px;
+}
+
+.galeria-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.boton-filtro,
+.boton-reiniciar {
+    background-color: white;
+    color: #247B89;
+    border-color: #247B89;
+}
+
+.boton-filtro:hover,
+.boton-reiniciar:hover {
+    background-color: #247B89;
+    color: white;
+}
+
+/* Identificador visual del filtro seleccionado */
+
+.boton-filtro[aria-pressed="true"] {
+    background-color: #247B89;
+    color: white;
+    text-decoration: underline;
+}
+
+.galeria-estado {
+    margin-top: 16px;
+}
+
+
+/* ---------- 7. CONTACTO ---------- */
+
+/* Información de contacto */
+
+.aviso-demostrativo {
+    background-color: #E0F2F4;
+    padding: 16px;
+    border-left: 4px solid #247B89;
+    border-radius: 4px;
+}
+
+.datos-contacto {
+    padding: 20px;
+    margin: 24px 0;
+    font-style: normal;
+}
+
+/* Links de redes sociales */
+
+.redes-sociales {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+}
+
+.red-social-enlace {
+    display: inline-block;
+    background-color: #E0F2F4;
+    color: #216D79;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+
+/* ---------- 8. FORMULARIO ---------- */
+
+/* Seccion de formulario */
+
+#seccion-formulario {
+    max-width: 800px;
+}
+
+.formulario {
+    padding: 28px;
+}
+
+/* Contenedor del formulario */
+
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: block;
+    color: #0D1523;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.campo input,
+.campo textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #F4F7F8;
+    color: #0D1523;
+    border: 1px solid #64748B;
+    border-radius: 6px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+/* Botón de enviar */
+
+.boton-enviar {
+    width: 100%;
+}
+
+/* Mensajes de error */
+
+.campo [aria-invalid="true"] {
+    border: 2px solid #B42318;
+}
+
+.mensaje-error {
+    color: #B42318;
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+.mensaje-error:empty {
+    display: none;
+}
+
+/* Confirmación del formulario */
+
+.mensaje-confirmacion {
+    background-color: #E8F5EC;
+    color: #185537;
+    border: 1px solid #24734A;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 24px;
+}
+
+
+/* ---------- 9. PIE DE PÁGINA ---------- */
+
+.pie-pagina {
+    background-color: #0D1523;
+    color: #C5D0D8;
+    padding: 32px 24px;
+    text-align: center;
+}
+
+.pie-pagina a {
+    color: #75CED8;
+}
+
+
+/* ---------- 10. ACCESIBILIDAD ---------- */
+
+/* Foco visible para uso de teclado */
+
+:focus-visible {
+    outline: 3px solid #247B89;
+    outline-offset: 4px;
+}
+
+/* Foco blanco, contraste con fondos oscuros */
+
+.seccion-presentacion :focus-visible,
+.pie-pagina :focus-visible {
+    outline-color: white;
+}
+
+/* Enlace para saltar al contenido principal */
+
+.enlace-saltar {
+    position: absolute;
+    top: -100px;
+    left: 8px;
+    background-color: white;
+    padding: 12px;
+    z-index: 10;
+}
+
+.enlace-saltar:focus {
+    top: 8px;
+}
+
+/* Elementos ocultos JS */
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* ---------- 11. DISEÑO RESPONSIVE ---------- */
+
+
+
+
+/* Diseño adaptado a celular */
+
+@media (max-width: 600px) {
+
+    /* Encabezado y menú */
+
+    .encabezado {
+        flex-direction: column;
+        padding: 16px;
+    }
+
+    .menu-principal-lista {
+        justify-content: center;
+        gap: 4px;
+    }
+
+    .menu-principal-enlace {
+        padding: 8px 10px;
+    }
+
+    /* Tamaño de los títulos */
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    /* Espacio de las secciones */
+
+    .seccion {
+        padding: 32px 18px;
+    }
+
+    .seccion-presentacion {
+        padding: 44px 18px;
+    }
+
+    /* Columna de servicios y galería */
+
+    .lista-servicios,
+    .galeria {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    /* Navegación interna */
+
+    .navegacion-interna ul {
+        flex-direction: column;
+    }
+
+    .navegacion-interna a {
+        width: 100%;
+    }
+
+    /* Ajuste del formulario */
+
+    .formulario {
+        padding: 18px;
+    }
+
+}
