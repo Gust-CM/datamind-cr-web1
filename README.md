@@ -11,3 +11,18 @@ Tecnologías:
 - JavaScript
 
 Desarrollo colaborativo mediante Git y GitHub.
+
+## Estructura del proyecto
+
+```
+datamind-cr-web1/
+├── index.html          # Página de inicio
+├── galeria.html        # Galería
+├── contacto.html       # Contacto
+└── assets/
+    ├── css/            # Hojas de estilo (estilos.css)
+    ├── fonts/          # Tipografías (Poppins)
+    └── img/            # Imágenes y logos (SVG)
+```
+
+Los archivos JavaScript irán en `assets/js/`.
